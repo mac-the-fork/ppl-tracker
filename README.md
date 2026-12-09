@@ -44,7 +44,7 @@ cd PPLCore && swift test
 |---|---|
 | `PPLCore/` | The engine: catalog, progression, rotation, workout in progress, history, recaps. No UI. |
 | `PPLTracker/` | The SwiftUI app: screens, SwiftData storage, notifications, rest-timer audio. |
-| `docs/` | Program rules and design notes. |
+| `docs/` | Program rules, design notes, and the privacy policy and support pages. |
 
 ## Feedback and forks
 
